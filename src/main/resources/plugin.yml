@@ -1,0 +1,14 @@
+name: MineShapes
+version: 1.0.0
+main: az.mineshapes.MineShapes
+api-version: '1.21'
+description: Vein mining and shaped mining modes (tunnel, 3x3, room)
+commands:
+  mine:
+    description: Change your mining mode
+    usage: /mine [mode|off|list|reload]
+    aliases: [ms]
+permissions:
+  mineshapes.reload:
+    description: Reload the config
+    default: op
