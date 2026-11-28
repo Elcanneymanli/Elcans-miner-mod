@@ -1,0 +1,69 @@
+# Oyunçu üçün ilkin mod (off, vein və ya shapes altındakı adlardan biri)
+default-mode: vein
+
+# Sneak (əyilmə) ayarları
+# vein.require-sneak: true  -> vein yalnız əyiləndə işləyir
+# shapes-sneak-breaks-single: true -> forma rejimlərində əyiləndə yalnız 1 blok qırılır
+shapes-sneak-breaks-single: true
+
+# true olsa, yalnız əlindəki alətlə düzgün qırılan bloklar qırılır
+# (məs. pickaxe ilə torpaq tunelində torpaq qırılmaya bilər; belə olsa false et)
+only-correct-tool: true
+
+# Alətin dayanıqlığı bitməzdən əvvəl dayan
+stop-before-tool-breaks: true
+
+# Bir formanın maksimum blok sayı (width*height*depth)
+max-volume: 200
+
+vein:
+  max-chain: 100
+  require-sneak: true
+  groups:
+    ores:
+      tools: [_PICKAXE]
+      tags:
+        - minecraft:coal_ores
+        - minecraft:iron_ores
+        - minecraft:copper_ores
+        - minecraft:gold_ores
+        - minecraft:redstone_ores
+        - minecraft:lapis_ores
+        - minecraft:diamond_ores
+        - minecraft:emerald_ores
+      materials:
+        - ANCIENT_DEBRIS
+        - NETHER_QUARTZ_ORE
+        - NETHER_GOLD_ORE
+    logs:
+      tools: [_AXE]
+      tags:
+        - minecraft:logs
+      materials: []
+    stone:
+      enabled: false
+      tools: [_PICKAXE]
+      tags: []
+      materials:
+        - STONE
+        - DEEPSLATE
+        - GRANITE
+        - DIORITE
+        - ANDESITE
+        - TUFF
+
+# Forma rejimləri. Ad istədiyin kimi dəyişə və ya yeni əlavə edə bilərsən.
+# width = eni, height = hündürlüyü, depth = divara doğru dərinliyi
+shapes:
+  tunnel2x1:
+    width: 1
+    height: 2
+    depth: 4
+  tunnel3x3:
+    width: 3
+    height: 3
+    depth: 4
+  room:
+    width: 5
+    height: 3
+    depth: 5
